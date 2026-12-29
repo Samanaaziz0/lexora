@@ -1,0 +1,50 @@
+Abundant|What does 'Abundant' mean?|plentiful|scarce|tiny|noisy|General Vocabulary|Easy
+Brave|What does 'Brave' mean?|courageous|fearful|lazy|rude|General Vocabulary|Easy
+Rapid|What does 'Rapid' mean?|quick|slow|heavy|dull|General Vocabulary|Easy
+Ancient|What does 'Ancient' mean?|very old|modern|bright|empty|General Vocabulary|Easy
+Assist|What does 'Assist' mean?|help|block|ignore|delay|General Vocabulary|Easy
+Silent|What does 'Silent' mean?|quiet|loud|angry|sharp|General Vocabulary|Easy
+Huge|What does 'Huge' mean?|very large|thin|weak|late|General Vocabulary|Easy
+Begin|What does 'Begin' mean?|start|finish|break|hide|General Vocabulary|Easy
+Generous|What does 'Generous' mean?|willing to give|selfish|shy|tired|General Vocabulary|Easy
+Fragile|What does 'Fragile' mean?|easily broken|strong|soft|round|General Vocabulary|Easy
+Analyze|What does 'Analyze' mean?|examine in detail|guess|copy|erase|Academic English|Medium
+Hypothesis|What does 'Hypothesis' mean?|testable explanation|final proof|summary|opinion poll|Academic English|Medium
+Significant|What does 'Significant' mean?|important|minor|random|secret|Academic English|Medium
+Evaluate|What does 'Evaluate' mean?|judge the value of|memorise|decorate|postpone|Academic English|Medium
+Coherent|What does 'Coherent' mean?|logically connected|confused|colourful|brief|Academic English|Medium
+Infer|What does 'Infer' mean?|conclude from evidence|shout|measure|invent|Academic English|Medium
+Ambiguous|What does 'Ambiguous' mean?|open to two meanings|obvious|false|formal|Academic English|Medium
+Synthesize|What does 'Synthesize' mean?|combine into a whole|separate|repeat|delete|Academic English|Medium
+Empirical|What does 'Empirical' mean?|based on observation|imaginary|ancient|legal|Academic English|Medium
+Mitigate|What does 'Mitigate' mean?|make less severe|worsen|celebrate|record|Academic English|Medium
+Greet|What does 'Greet' mean?|welcome|ignore|leave|argue|Daily Conversation|Easy
+Borrow|What does 'Borrow' mean?|take and return|give away|sell|break|Daily Conversation|Easy
+Polite|What does 'Polite' mean?|well mannered|rude|loud|careless|Daily Conversation|Easy
+Invite|What does 'Invite' mean?|ask to join|refuse|forget|blame|Daily Conversation|Easy
+Apologize|What does 'Apologize' mean?|say sorry|boast|complain|refuse|Daily Conversation|Easy
+Hurry|What does 'Hurry' mean?|move quickly|rest|wait|sleep|Daily Conversation|Easy
+Agree|What does 'Agree' mean?|share an opinion|object|doubt|deny|Daily Conversation|Easy
+Cheap|What does 'Cheap' mean?|low in price|costly|rare|heavy|Daily Conversation|Easy
+Busy|What does 'Busy' mean?|having much to do|idle|asleep|bored|Daily Conversation|Easy
+Neighbour|What does 'Neighbour' mean?|person living nearby|stranger abroad|employer|relative|Daily Conversation|Easy
+Evaporation|What does 'Evaporation' mean?|liquid turning to gas|gas turning to liquid|solid melting|water freezing|Science|Medium
+Gravity|What does 'Gravity' mean?|force attracting masses|electric charge|heat flow|light bending|Science|Medium
+Cell|What does 'Cell' mean?|basic unit of life|tiny planet|chemical bond|energy wave|Science|Medium
+Orbit|What does 'Orbit' mean?|path around a body|spin on an axis|straight fall|surface layer|Science|Medium
+Molecule|What does 'Molecule' mean?|bonded group of atoms|single proton|living tissue|pure energy|Science|Medium
+Friction|What does 'Friction' mean?|force resisting motion|force of lift|stored heat|sound echo|Science|Medium
+Species|What does 'Species' mean?|group able to interbreed|single organ|rock type|weather pattern|Science|Medium
+Catalyst|What does 'Catalyst' mean?|speeds up a reaction|stops all reactions|final product|measuring tool|Science|Medium
+Density|What does 'Density' mean?|mass per unit volume|speed per second|force per area|total weight|Science|Medium
+Photosynthesis|What does 'Photosynthesis' mean?|plants making food from light|animals digesting food|rocks wearing away|cells dividing|Science|Medium
+Algorithm|What does 'Algorithm' mean?|step by step procedure|computer screen|power supply|network cable|Technology|Medium
+Encryption|What does 'Encryption' mean?|encoding data for secrecy|deleting data|printing data|copying data|Technology|Medium
+Bandwidth|What does 'Bandwidth' mean?|data transfer capacity|screen width|disk size|battery life|Technology|Medium
+Compiler|What does 'Compiler' mean?|translates source to machine code|edits photos|cools the processor|stores backups|Technology|Medium
+Cache|What does 'Cache' mean?|fast temporary storage|permanent archive|input device|power switch|Technology|Medium
+Firewall|What does 'Firewall' mean?|filters network traffic|speeds up typing|draws graphics|charges devices|Technology|Medium
+Database|What does 'Database' mean?|organised collection of data|single variable|web browser|keyboard layout|Technology|Medium
+Server|What does 'Server' mean?|computer providing services|pointing device|image format|wall socket|Technology|Medium
+Debug|What does 'Debug' mean?|find and fix errors|add new users|shut down|compress files|Technology|Medium
+Protocol|What does 'Protocol' mean?|rules for communication|hardware casing|programming bug|user password|Technology|Medium

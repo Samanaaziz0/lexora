@@ -1,0 +1,11 @@
+<resources>
+<string name="gemini_model">gemini-3.5-flash-lite</string>
+<style name="T" parent="Theme.MaterialComponents.Light.NoActionBar">
+<item name="colorPrimary">#4B2E83</item><item name="colorPrimaryVariant">#14213D</item>
+<item name="colorSecondary">#7C4DFF</item><item name="android:statusBarColor">#14213D</item>
+<item name="android:windowBackground">@color/bg</item></style>
+<color name="bg">#F4F1FF</color>
+<string-array name="categories"><item>All</item><item>General Vocabulary</item><item>Academic English</item><item>Daily Conversation</item><item>Science</item><item>Technology</item></string-array>
+<string-array name="levels"><item>All</item><item>Easy</item><item>Medium</item><item>Hard</item></string-array>
+<color name="navy">#14213D</color><color name="purple">#6A3FC4</color>
+</resources>

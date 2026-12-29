@@ -1,0 +1,54 @@
+[
+    {
+        "merged": "com.fiore.linguaquest.app-merged_res-41:/drawable_card.xml.flat",
+        "source": "com.fiore.linguaquest.app-main-43:/drawable/card.xml"
+    },
+    {
+        "merged": "com.fiore.linguaquest.app-merged_res-41:/layout_item_feedback.xml.flat",
+        "source": "com.fiore.linguaquest.app-main-43:/layout/item_feedback.xml"
+    },
+    {
+        "merged": "com.fiore.linguaquest.app-merged_res-41:/drawable_field.xml.flat",
+        "source": "com.fiore.linguaquest.app-main-43:/drawable/field.xml"
+    },
+    {
+        "merged": "com.fiore.linguaquest.app-merged_res-41:/drawable_header.xml.flat",
+        "source": "com.fiore.linguaquest.app-main-43:/drawable/header.xml"
+    },
+    {
+        "merged": "com.fiore.linguaquest.app-merged_res-41:/layout_activity_login.xml.flat",
+        "source": "com.fiore.linguaquest.app-main-43:/layout/activity_login.xml"
+    },
+    {
+        "merged": "com.fiore.linguaquest.app-merged_res-41:/layout_item_history.xml.flat",
+        "source": "com.fiore.linguaquest.app-main-43:/layout/item_history.xml"
+    },
+    {
+        "merged": "com.fiore.linguaquest.app-merged_res-41:/layout_activity_quiz.xml.flat",
+        "source": "com.fiore.linguaquest.app-main-43:/layout/activity_quiz.xml"
+    },
+    {
+        "merged": "com.fiore.linguaquest.app-merged_res-41:/drawable_option.xml.flat",
+        "source": "com.fiore.linguaquest.app-main-43:/drawable/option.xml"
+    },
+    {
+        "merged": "com.fiore.linguaquest.app-merged_res-41:/drawable_ic_logo.xml.flat",
+        "source": "com.fiore.linguaquest.app-main-43:/drawable/ic_logo.xml"
+    },
+    {
+        "merged": "com.fiore.linguaquest.app-merged_res-41:/layout_activity_splash.xml.flat",
+        "source": "com.fiore.linguaquest.app-main-43:/layout/activity_splash.xml"
+    },
+    {
+        "merged": "com.fiore.linguaquest.app-merged_res-41:/layout_activity_result.xml.flat",
+        "source": "com.fiore.linguaquest.app-main-43:/layout/activity_result.xml"
+    },
+    {
+        "merged": "com.fiore.linguaquest.app-merged_res-41:/layout_activity_home.xml.flat",
+        "source": "com.fiore.linguaquest.app-main-43:/layout/activity_home.xml"
+    },
+    {
+        "merged": "com.fiore.linguaquest.app-merged_res-41:/layout_activity_history.xml.flat",
+        "source": "com.fiore.linguaquest.app-main-43:/layout/activity_history.xml"
+    }
+]
