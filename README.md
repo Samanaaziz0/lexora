@@ -54,7 +54,7 @@ flowchart LR
 
 **You need:** Android Studio Hedgehog or newer, a Firebase project, and a device or emulator with Google Play.
 
-1. Open the `LinguaQuest` folder in Android Studio.
+1. Open the `Lexora` folder in Android Studio.
 2. In Firebase, add an Android app with the package `com.fiore.linguaquest`.
 3. Enable **Authentication** (Email/Password and Google).
 4. Add your debug **SHA-1** and **SHA-256** fingerprints.
