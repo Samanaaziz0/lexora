@@ -121,10 +121,6 @@ questions/{questionId}          id, word, question, options,
 | Google Sign-In error 10 | Check the SHA-1 fingerprint |
 | AI unavailable | Check AI Logic and `gemini_model` in `values.xml` |
 
-## 📸 Screenshots
-
-*Add screenshots of the Login, Quiz, Result and History screens here.*
-
 ## 🔮 Future Improvements
 
 - Repository layer with ViewModel and LiveData
@@ -135,7 +131,5 @@ questions/{questionId}          id, word, question, options,
 ---
 
 <div align="center">
-
-**Developed by Fiore** · BS Computer Science, KICSIT
 
 </div>
