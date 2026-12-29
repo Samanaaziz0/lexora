@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📘 LinguaQuest
+# 📘 Lexora
 
 ### *Learn Words. Master Language.*
 
