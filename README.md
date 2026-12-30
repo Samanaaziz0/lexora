@@ -126,7 +126,7 @@ questions/{questionId}          id, word, question, options,
 - Repository layer with ViewModel and LiveData
 - Hard-level questions
 - Fuller performance logging
-- Automated tests
+- Automated test
 
 ---
 
